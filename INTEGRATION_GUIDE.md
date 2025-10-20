@@ -7,7 +7,6 @@ This guide shows how to integrate the Chatbot into your React application.
 ### 1. Install Dependencies
 
 In your chatbot project directory, install the required dependencies:
-
 ```bash
 npm install express cors express-session
 npm install --save-dev @types/express @types/cors @types/express-session
@@ -16,7 +15,6 @@ npm install --save-dev @types/express @types/cors @types/express-session
 ### 2. Environment Variables
 
 Create a `.env` file in your chatbot project root:
-
 ```env
 GEMINI_API_KEY=your_gemini_api_key_here
 PORT=3001
@@ -28,7 +26,6 @@ NODE_ENV=development
 ### 3. Start the Backend Server
 
 Run the API server:
-
 ```bash
 # Development mode with auto-reload
 npm run dev:api
@@ -44,7 +41,6 @@ The API will be available at `http://localhost:3001`
 ### 1. Copy UI Components
 
 Copy the `chatbot-ui/` folder to your React project's `src/` directory:
-
 ```
 your-react-app/
 ├── src/
@@ -58,7 +54,6 @@ your-react-app/
 ### 2. Install Material-UI Dependencies
 
 In your React project, install Material-UI:
-
 ```bash
 npm install @mui/material @emotion/react @emotion/styled
 npm install @mui/icons-material
@@ -67,7 +62,6 @@ npm install @mui/icons-material
 ### 3. Basic Usage
 
 Here's how to add the chatbot to any component:
-
 ```tsx
 import React, { useState } from 'react';
 import ChatbotWidget from './chatbot-ui/ChatbotWidget';
@@ -81,8 +75,8 @@ function App() {
     position: 'bottom-right', // or 'bottom-left'
     primaryColor: '#1976d2',
     secondaryColor: '#1565c0',
-    title: 'Chatbot Assistant',
-    placeholder: 'Ask me about MyVoucherSystem...',
+    title: 'Chat Assistant',
+    placeholder: 'Type your message...',
   };
 
   return (
@@ -111,7 +105,6 @@ export default App;
 ### 4. Advanced Usage with Custom Trigger
 
 You can trigger the chatbot from any element:
-
 ```tsx
 import React, { useState } from 'react';
 import { Button, Fab, IconButton } from '@mui/material';
@@ -157,7 +150,6 @@ function MyComponent() {
 ### 5. Environment Variables for Frontend
 
 Add to your React app's `.env` file:
-
 ```env
 REACT_APP_CHATBOT_API_URL=http://localhost:3001
 ```
@@ -174,14 +166,13 @@ The backend provides these endpoints:
 ## Customization
 
 ### Chatbot Configuration
-
 ```tsx
 const config: ChatbotConfig = {
-  apiUrl: process.env.NEXT_PUBLIC_CHATBOT_API_URL || 'http://localhost:3001',
+  apiUrl: process.env.REACT_APP_CHATBOT_API_URL || 'http://localhost:3001',
   position: 'bottom-right', // 'bottom-right' | 'bottom-left'
   primaryColor: '#1976d2',   // Main color for buttons and header
   secondaryColor: '#1565c0', // Hover color
-  title: 'MVS Assistant',    // Chat window title
+  title: 'Assistant',        // Chat window title
   placeholder: 'Type your message...', // Input placeholder
 };
 ```
@@ -205,7 +196,7 @@ The chatbot uses Material-UI theming. You can customize it further by:
 
 ### Frontend
 
-1. Set `NEXT_PUBLIC_CHATBOT_API_URL` to your production API URL
+1. Set `REACT_APP_CHATBOT_API_URL` to your production API URL
 2. Ensure CORS is properly configured for your domain
 
 ## Troubleshooting
@@ -223,4 +214,4 @@ Enable debug logging by setting `NODE_ENV=development` in your backend environme
 
 ## Support
 
-The chatbot is designed to answer questions about MyVoucherSystem.com and provide helpful information about the platform's features and usage.
+For issues or questions about the chatbot integration, please refer to the project documentation or create an issue in the repository.
