@@ -1,4 +1,4 @@
-# MVS Chatbot
+# Chatbot
 
 A simple chatbot for MyVoucherSystem.com built with Google Gemini AI, Express.js, and React.
 
@@ -112,17 +112,27 @@ npm run build
 npm run run-compiled
 ```
 
-## About MyVoucherSystem.com
+# Simple Chatbot
 
-This chatbot is specifically designed to help users understand and use MyVoucherSystem.com, a web application for:
+A lightweight, customizable chatbot starter built with TypeScript and Google's Gemini AI.
 
-- Creating petty cash requests for office supplies
-- Admin approval workflow
-- Accountant payment processing
-- Monthly voucher usage tracking
-- Internal company expense management
+## Overview
 
-The chatbot can answer questions about features, explain how the platform works, and guide users on getting started.
+This is a simple chatbot framework that can be customized for various use cases. The current implementation includes:
+
+- Natural language conversation interface
+- Conversation history management
+- Customizable system prompts and behavior
+- Command-line interface for testing
+- Easy integration with Google's Gemini AI
+
+## Features
+
+- Conversational AI: Powered by Google's Gemini 2.0 Flash model
+- Context Awareness: Maintains conversation history for coherent responses
+- Flexible Prompting: Easily customize the bot's personality and capabilities
+- Simple API: Clean interface for chat interactions
+- TypeScript: Full type safety and modern JavaScript features
 
 ## License
 
