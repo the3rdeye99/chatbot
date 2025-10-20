@@ -1,0 +1,45 @@
+# Vercel ignore file
+# Exclude files that don't need to be deployed
+
+# Development files
+.env
+.env.local
+.env.development
+
+# Documentation
+*.md
+!VERCEL_DEPLOYMENT.md
+
+# Git
+.git
+.gitignore
+
+# Node modules (Vercel installs these automatically)
+node_modules/
+
+# Build artifacts
+dist/
+build/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Test files
+test/
+tests/
+__tests__/
+*.test.ts
+*.spec.ts
+
+# CLI files (not needed for serverless functions)
+src/cli.ts
+src/api-server.ts
