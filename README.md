@@ -1,6 +1,6 @@
 # Chatbot
 
-A simple chatbot for MyVoucherSystem.com built with Google Gemini AI, Express.js, and React.
+A simple chatbot built with Google Gemini AI, Express.js, and React.
 
 ## Features
 
